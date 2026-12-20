@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · FrameLab</title>
+<script>
+  // Short FrameLab Coach invites (/join/<code>?r=&n=) aren't real pages;
+  // hand them to the join page. The app opens these links directly when
+  // it's installed, so this is only for browsers.
+  (function () {
+    var m = location.pathname.match(/^\/join\/([A-Za-z0-9_-]+)\/?$/);
+    if (m) {
+      var rest = location.search ? "&" + location.search.slice(1) : "";
+      location.replace("/join/?k=" + m[1] + rest + location.hash);
+    }
+  })();
+</script>
+<style>
+  body { margin: 0; padding: 60px 16px; font-family: -apple-system, system-ui, sans-serif; text-align: center; color: #1c1c1e; background: #f2f2f7; }
+  @media (prefers-color-scheme: dark) { body { color: #f2f2f7; background: #000; } }
+  a { color: #0a84ff; }
+</style>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p><a href="/">FrameLab</a> · <a href="/coach/">FrameLab Coach</a></p>
+</body>
+</html>
