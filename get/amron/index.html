@@ -6,8 +6,18 @@
 <title>FrameLab</title>
 <!-- Flier QR code landing: forwards to the home page tagged with this center's campaign. -->
 <link rel="canonical" href="https://framelabbowling.com/">
-<meta http-equiv="refresh" content="0; url=../../?ct=amron-lanes">
-<script>location.replace("../../?ct=amron-lanes" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../../?ct=amron-lanes"></noscript>
+<script>
+// Count the scan with GoatCounter (no cookies), then forward. Counting can never block the forward.
+// COUNTER is the GoatCounter site code; empty means counting is off.
+var COUNTER = "namrahkram";
+try {
+  if (COUNTER) navigator.sendBeacon("https://" + COUNTER + ".goatcounter.com/count?p=" +
+    encodeURIComponent("/get/amron/") + "&t=" + encodeURIComponent("Flier: amron-lanes") +
+    "&r=" + encodeURIComponent(document.referrer) + "&rnd=" + Math.random().toString(36).slice(2));
+} catch (e) {}
+location.replace("../../?ct=amron-lanes" + location.hash);
+</script>
 </head>
 <body>
 <p><a href="../../?ct=amron-lanes">Continue to FrameLab</a></p>
