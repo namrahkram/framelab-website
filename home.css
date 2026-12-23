@@ -202,17 +202,12 @@ main { padding: 24px 0 0; }
 .banner small { font-size: 12px; color: #ddd; }
 .in .banner { animation: drop 4.5s var(--ease) infinite; }
 @keyframes drop { 0%, 8% { transform: translateY(-130%); } 20%, 82% { transform: none; } 94%, 100% { transform: translateY(-130%); } }
-/* 1.0.3 tiles: sort options, league nights, problem report, glass */
-.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; padding: 0 14px; }
-.chips i { font-style: normal; font-size: 12px; font-weight: 600; padding: 6px 11px; border-radius: 999px; background: #2c2c2e; color: #ddd; }
-.chips i.on { background: var(--blue); color: #fff; }
+/* 1.0.3 tiles: problem report, glass */
 .demo .rows { width: 84%; background: #1c1c1e; border-radius: 14px; padding: 2px 14px; }
 .demo .rows div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; }
 .demo .rows div + div { border-top: 1px solid #38383a; }
 .demo .rows b { font-weight: 600; }
 .demo .rows em { font-style: normal; color: var(--green); }
-.d-stats .rows { font-size: 15px; }
-.d-stats .rows b { color: var(--blue); }
 .d-glass { background: radial-gradient(circle at 25% 30%, var(--cyan), transparent 55%), radial-gradient(circle at 78% 75%, var(--blue), transparent 55%), #0b1a2a; }
 .d-glass span { padding: 14px 26px; border-radius: 999px; font-size: 16px; font-weight: 600; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 8px 24px rgba(0,0,0,.3); }
 /* Tiles cut from real screens */
