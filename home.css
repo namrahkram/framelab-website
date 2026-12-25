@@ -373,6 +373,7 @@ main { padding: 24px 0 0; }
 .signup .intro { color: var(--soft); font-size: 15px; margin: 12px 0 18px; }
 .signup .close { position: absolute; top: 12px; right: 14px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.08); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
 .signup form { display: grid; gap: 14px; }
+.signup form[hidden] { display: none; }
 .signup label { display: grid; gap: 5px; font-weight: 600; font-size: 15px; }
 .signup small { font-weight: 400; color: var(--soft); font-size: 13px; line-height: 1.4; }
 .signup input[type=text], .signup input[type=email] {
