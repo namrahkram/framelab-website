@@ -191,6 +191,38 @@ button.zoomable:focus-visible { outline: 3px solid var(--cyan); outline-offset: 
 .lb-tip { position: absolute; left: 0; right: 0; bottom: 12px; margin: 0; text-align: center; font-size: 13px; color: var(--soft); pointer-events: none; }
 .lightbox.zoomed .lb-tip { display: none; }
 
+/* ---------- Web app ---------- */
+.announce {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; padding: 6px 16px 6px 6px;
+  border: 1px solid var(--line); border-radius: 999px; background: rgba(10,31,39,.7);
+  color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; transition: border-color .2s;
+}
+.announce:hover { border-color: var(--cyan); }
+.announce:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+.announce b { padding: 3px 10px; border-radius: 999px; background: var(--cyan); color: var(--deep); font-size: 13px; }
+.web, #scoring, #sharing, #updates, #start { scroll-margin-top: 52px; }
+.web { padding-bottom: 48px; }
+.web .section-head p b { color: #fff; font-weight: 600; }
+.web .section-head .chips { justify-content: center; }
+.web-stage { position: relative; max-width: 980px; margin: 44px auto 0; padding-right: 7%; }
+.web-stage .iphone { position: absolute; right: 0; bottom: -5%; width: 19%; z-index: 2; }
+/* A browser page has no room left for the camera cutout, so leave it off. */
+.web-stage .iphone .screen::after { display: none; }
+.browser {
+  overflow: hidden; border-radius: 14px; background: #1b2b32;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 30px 70px rgba(0,0,0,.55);
+}
+.browser-bar { display: flex; align-items: center; gap: 7px; height: 38px; padding: 0 14px; }
+.browser-bar i { width: 11px; height: 11px; border-radius: 50%; background: rgba(255,255,255,.22); }
+.browser-bar span {
+  flex: 1; max-width: 380px; margin: 0 auto; padding: 3px 12px; border-radius: 8px; overflow: hidden;
+  background: rgba(255,255,255,.09); color: var(--soft); font-size: 13px; text-align: center; text-overflow: ellipsis; white-space: nowrap;
+}
+.browser .screen { width: 100%; height: auto; }
+.web-points { margin-top: 84px; }
+.web-points .role h3 { margin-top: 0; }
+.web-start { margin-top: 44px; text-align: center; }
+
 /* ---------- Feature rows ---------- */
 main { padding: 24px 0 0; }
 .feature {
@@ -404,6 +436,9 @@ details.older .timeline { margin-top: 0; }
   .fan-labels b { font-size: 18px; }
 }
 @media (max-width: 560px) {
+  .web-stage { padding-right: 0; }
+  .web-stage .iphone { position: static; width: 58%; margin: 28px auto 0; }
+  .web-points { margin-top: 44px; }
   .hero { padding-top: 44px; }
   .brand img { width: 56px; height: 56px; border-radius: 14px; }
   .brand span { font-size: 40px; }
