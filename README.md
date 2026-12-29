@@ -44,6 +44,8 @@ and a dashed placeholder naming the file if it doesn't. Save these into
 | `results-iphone.png` | iPhone | Match Results peek with opponent bowler scores |
 | `leaves-iphone.png` | iPhone | Leave detail with Impact to Score |
 | `records-iphone.png` | iPhone | Program Records for a squad |
+| `web-scoring.png`, `web-stats.png`, `web-home.png` | Browser, 1280 x 800 at 2x | The web app, from its practice version with the made-up season |
+| `web-phone.png` | Phone, 390 x 844 at 3x | Scoring on the web app, same practice version |
 | `card-match.png` | Share card, 4:5 Post | Match Recap |
 | `card-player.png` | Share card, 4:5 Post | Player of the Match |
 | `card-tournament.png` | Share card, 4:5 Post | Tournament Recap |
