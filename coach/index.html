@@ -5,33 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FrameLab Coach: Team Scoring and Stats for Bowling</title>
 <link rel="canonical" href="https://framelabbowling.com/coach/">
-<meta name="description" content="Scoring and stats for high school and college bowling teams. Score Squad games, Bakers and Championship rounds, see what every leave cost, and share the night. On the web, iPhone, iPad and Mac.">
+<meta name="description" content="Scoring and stats for high school and college bowling teams. Score Squad games, Bakers and Championship rounds, see what every leave cost, and share the night. Works in any browser, with nothing to install.">
 <meta name="theme-color" content="#0f2c36">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FrameLab Coach">
-<meta property="og:description" content="Score the match. Coach the team. Scoring and stats for high school and college bowling teams on the web, iPhone, iPad and Mac.">
+<meta property="og:description" content="Score the match. Coach the team. Scoring and stats for high school and college bowling teams, right in your browser.">
 <meta property="og:url" content="https://framelabbowling.com/coach/">
-<meta property="og:image" content="https://framelabbowling.com/coach/img/og.png">
+<meta property="og:image" content="https://framelabbowling.com/coach/img/og-web.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "WebApplication",
   "name": "FrameLab Coach",
   "url": "https://framelabbowling.com/coach/",
   "description": "Scoring and stats for high school and college bowling teams.",
   "applicationCategory": "SportsApplication",
-  "operatingSystem": "Web, iOS, iPadOS, macOS",
-  "image": "https://framelabbowling.com/coach/img/icon.png",
-  "installUrl": "https://testflight.apple.com/join/vv7PHR8K",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "Free while in beta."
-  }
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires a modern web browser",
+  "image": "https://framelabbowling.com/coach/img/icon.png"
 }
 </script>
 <link rel="icon" href="img/icon.png">
@@ -39,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="home.css?v=6">
+<link rel="stylesheet" href="home.css?v=7">
 </head>
 <body>
 
@@ -53,7 +47,6 @@
   <div class="wrap">
     <a class="mark" href="#top"><img src="img/icon.png" width="28" height="28" alt="">FrameLab Coach</a>
     <nav>
-      <a href="#web">Web App</a>
       <a href="#scoring">Features</a>
       <a href="#sharing">Sharing</a>
       <a href="#updates">Updates</a>
@@ -69,19 +62,20 @@
       <img src="img/icon.png" width="72" height="72" alt="">
       <span>FrameLab Coach</span>
     </div>
-    <div class="reveal d1"><a class="announce" href="#web"><b>New</b>Now on the web <span aria-hidden="true">&rarr;</span></a></div>
     <h1 class="reveal d1">Score the match. <em>Coach the team.</em></h1>
     <p class="lede reveal d2">Ditch the clipboard and the spreadsheet. Know which spares are costing your team matches, which bowler is heating up, and who's about to break the school record. Scoring and stats for high school and college&nbsp;bowling.</p>
     <div class="buttons reveal d3">
-      <a class="btn primary" href="#web">See the Web App</a>
-      <a class="btn ghost" href="https://testflight.apple.com/join/vv7PHR8K">Join the TestFlight Beta</a>
+      <a class="btn primary" href="mailto:framelab.bowling@gmail.com?subject=FrameLab%20Coach%20access&amp;body=School%20or%20team%3A%0AYour%20name%20and%20role%3A%0AWhat%20you%20score%20on%20%28Chromebook%2C%20PC%2C%20tablet...%29%3A%0A">Request Access</a>
+      <a class="btn ghost" href="#scoring">See what it does</a>
     </div>
-    <p class="note reveal d3">The iPhone, iPad and Mac app is free while in beta. Coming to the App Store in&nbsp;2027.</p>
+    <p class="note reveal d3">Works in your browser on a Chromebook, PC, Mac, tablet or phone. Nothing to&nbsp;install.</p>
   </div>
   <div class="hero-stage wrap" aria-hidden="true">
-    <div class="device mac"><div class="bezel"><div class="screen" data-shot="img/stats-mac.png" data-label="Mac · Stats, Team view"></div></div><div class="base"></div></div>
-    <div class="device ipad"><div class="bezel"><div class="screen" data-shot="img/scoring-ipad.png" data-label="iPad landscape · scoring a Squad game: scoresheet + pin deck"></div></div></div>
-    <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/home-iphone.png" data-label="iPhone · Home with Up Next"></div></div></div>
+    <div class="browser">
+        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>coach.framelabbowling.com</span></div>
+        <img class="screen" src="img/web-scoring.png" width="2560" height="1600" alt="">
+      </div>
+    <div class="device phone"><div class="bezel"><div class="screen" data-shot="img/web-phone-home.png" data-label="Phone · Home with Up next"></div></div></div>
   </div>
 </section>
 
@@ -90,25 +84,25 @@
   <!-- Web app -->
   <section class="web wrap" id="web">
     <div class="section-head reveal">
-      <p class="kicker">New: FrameLab Coach on the web</p>
-      <h2>No iPad? <em>No problem.</em></h2>
-      <p>Score matches, run your roster and dig into stats at <b>coach.framelabbowling.com</b>. It works on a Chromebook, a Windows PC, a Mac, a tablet or a&nbsp;phone.</p>
-      <div class="chips" role="group" aria-label="Choose a web app screen to show">
-        <button type="button" data-for="web-screens" data-show="scoring" aria-pressed="true" style="--c:var(--match)"><span class="dot"></span>Scoring</button>
+      <p class="kicker">Works anywhere</p>
+      <h2>Any computer. <em>Any lane.</em></h2>
+      <p>Open <b>coach.framelabbowling.com</b> on whatever you have. Score on a tablet at the lanes, check stats on your phone on the bus, and print the season summary from your&nbsp;desk.</p>
+      <div class="chips" role="group" aria-label="Choose a screen to show">
+        <button type="button" data-for="web-screens" data-show="home" aria-pressed="true" style="--c:var(--practice)"><span class="dot"></span>Season at a glance</button>
+        <button type="button" data-for="web-screens" data-show="scoring" aria-pressed="false" style="--c:var(--match)"><span class="dot"></span>Scoring</button>
         <button type="button" data-for="web-screens" data-show="stats" aria-pressed="false" style="--c:var(--baker)"><span class="dot"></span>Stats</button>
-        <button type="button" data-for="web-screens" data-show="home" aria-pressed="false" style="--c:var(--practice)"><span class="dot"></span>Season at a glance</button>
       </div>
     </div>
     <div class="web-stage reveal">
       <div class="browser">
         <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>coach.framelabbowling.com</span></div>
         <div class="switcher" id="web-screens">
-          <img class="screen is-on" data-type="scoring" src="img/web-scoring.png" width="2560" height="1600" alt="Scoring a Squad game in a web browser, with the pin deck beside the scoresheet">
+          <img class="screen" data-type="scoring" src="img/web-scoring.png" width="2560" height="1600" loading="lazy" alt="Scoring a Squad game in a web browser, with the pin deck beside the scoresheet">
           <img class="screen" data-type="stats" src="img/web-stats.png" width="2560" height="1600" loading="lazy" alt="Team stats in a web browser, in dark mode">
-          <img class="screen" data-type="home" src="img/web-home.png" width="2560" height="1600" loading="lazy" alt="The Home page in a web browser, with the next match, squad records and season roster">
+          <img class="screen is-on" data-type="home" src="img/web-home.png" width="2560" height="1600" loading="lazy" alt="The Home page in a web browser, with the next match, squad records and season roster">
         </div>
       </div>
-      <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/web-phone.png" data-label="Phone · scoring on the web"></div></div></div>
+      <div class="device phone"><div class="bezel"><div class="screen" data-shot="img/web-phone.png" data-label="Phone · scoring"></div></div></div>
     </div>
     <div class="roles web-points">
       <div class="role reveal">
@@ -122,35 +116,38 @@
         <p class="detail">Open the match while you're connected. After that you can keep scoring offline, and your scores are sent when you're&nbsp;back.</p>
       </div>
       <div class="role reveal d2">
-        <h3>Bring your season</h3>
-        <p class="pitch">Already on the app? Take it all with&nbsp;you.</p>
-        <p class="detail">Import an app backup to move your bowlers, events and scores, or add your roster from a&nbsp;spreadsheet.</p>
+        <h3>Bring your roster</h3>
+        <p class="pitch">Skip the typing on day&nbsp;one.</p>
+        <p class="detail">Add your bowlers from a spreadsheet, set up your squads and schedule, and start&nbsp;scoring.</p>
       </div>
     </div>
     <div class="web-start reveal">
       <div class="buttons">
-        <a class="btn primary" href="mailto:framelab.bowling@gmail.com?subject=FrameLab%20Coach%20web%20access&amp;body=School%20or%20team%3A%0AYour%20name%20and%20role%3A%0AWhat%20you%20score%20on%20%28iPad%2C%20Chromebook%2C%20PC...%29%3A%0AAlready%20using%20the%20FrameLab%20Coach%20app%3F%20%28yes%20or%20no%29%3A%0A">Request Web Access</a>
+        <a class="btn primary" href="mailto:framelab.bowling@gmail.com?subject=FrameLab%20Coach%20access&amp;body=School%20or%20team%3A%0AYour%20name%20and%20role%3A%0AWhat%20you%20score%20on%20%28Chromebook%2C%20PC%2C%20tablet...%29%3A%0A">Request Access</a>
         <a class="btn ghost" href="https://coach.framelabbowling.com/">Sign In</a>
       </div>
       <p class="note">New programs are by request for now. Email us and we'll send you a link to start yours. Joining a team? Ask your coach for an&nbsp;invite.</p>
-      <p class="note">Only people you approve can see your program. <a href="https://coach.framelabbowling.com/#/privacy">Web app privacy&nbsp;policy</a></p>
+      <p class="note">Only people you approve can see your program. <a href="https://coach.framelabbowling.com/#/privacy">Privacy&nbsp;policy</a></p>
     </div>
   </section>
 
   <!-- Scoring -->
   <section class="feature wide wrap" id="scoring">
     <div class="art reveal">
-      <div class="device ipad"><div class="bezel switcher" id="formats">
-        <div class="screen is-on" data-type="squad" data-shot="img/scoring-ipad.png" data-label="iPad landscape · scoring a Squad game"></div>
-        <div class="screen" data-type="baker" data-shot="img/bakers-ipad.png" data-label="iPad landscape · a Baker game with the Bakers column"></div>
-        <div class="screen" data-type="championship" data-shot="img/championship-ipad.png" data-label="iPad landscape · the Championship Baker at the Holiday Classic"></div>
-        <div class="screen" data-type="practice" data-shot="img/practice-ipad.png" data-label="iPad landscape · a practice with its drills"></div>
-      </div></div>
+      <div class="browser">
+        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>coach.framelabbowling.com</span></div>
+        <div class="switcher" id="formats">
+          <img class="screen is-on" data-type="squad" src="img/web-scoring.png" width="2560" height="1600" loading="lazy" alt="Scoring a Squad game, with the pin deck beside the scoresheet">
+          <img class="screen" data-type="baker" src="img/web-baker.png" width="2560" height="1600" loading="lazy" alt="A finished Baker game, with who bowled each frame">
+          <img class="screen" data-type="championship" src="img/web-championship.png" width="2560" height="1600" loading="lazy" alt="The Championship game at a tournament">
+          <img class="screen" data-type="practice" src="img/web-practice.png" width="2560" height="1600" loading="lazy" alt="A practice, with drill results for each bowler">
+        </div>
+      </div>
     </div>
     <div class="copy reveal d1">
       <p class="kicker match">Match &amp; tournament scoring</p>
       <h2>Every format. <em>One scoresheet.</em></h2>
-      <p>Score the whole lineup frame by frame on the pin deck, or just enter totals. Sub a bowler mid-game, split the lineup across two lane pairs, and keep the opponent's score at the&nbsp;top.</p>
+      <p>Score the whole lineup frame by frame on the pin deck, or just enter totals. Sub a bowler mid-game, split the lineup across two lane pairs, and keep the opponent's score beside&nbsp;it.</p>
       <div class="chips" role="group" aria-label="Show a game type in the screenshot">
         <button type="button" data-for="formats" data-show="squad" aria-pressed="true" style="--c:var(--match)"><span class="dot"></span>Squad games</button>
         <button type="button" data-for="formats" data-show="baker" aria-pressed="false" style="--c:var(--baker)"><span class="dot"></span>Bakers</button>
@@ -164,18 +161,18 @@
   <section class="feature flip wrap">
     <div class="art reveal">
       <div class="pair">
-        <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/lineup-iphone.png" data-label="iPhone · Start Game lineup, mid-drag"></div></div></div>
-        <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/results-iphone.png" data-label="iPhone · Match Results peek with opponent bowler scores"></div></div></div>
+        <div class="device phone"><div class="bezel"><div class="screen" data-shot="img/web-phone-lineup.png" data-label="Phone · bowling order and lanes"></div></div></div>
+        <div class="device phone"><div class="bezel"><div class="screen" data-shot="img/web-phone-results.png" data-label="Phone · match results"></div></div></div>
       </div>
     </div>
     <div class="copy reveal d1">
-      <p class="kicker">Start Game &amp; Match Results</p>
+      <p class="kicker">Lineups &amp; match results</p>
       <h2>Set the lineup. <em>Watch the match.</em></h2>
-      <p>Drag bowlers into order before each game. Mid-match, peek at Match Results to see where every game stands and how many pins separate the&nbsp;teams.</p>
+      <p>Drag bowlers into order, even in the middle of a game. Then open the match to see where every game stands and how many pins separate the&nbsp;teams.</p>
       <ul class="ticks">
-        <li><b>Drag to reorder</b> lineups, with each bowler's recent form beside their&nbsp;name</li>
+        <li><b>Drag to reorder</b>, and scores already entered stay with each&nbsp;bowler</li>
         <li><b>Opponent bowler scores</b>, or just their total if that's all you&nbsp;have</li>
-        <li><b>Recommended Baker order</b> from your bowlers'&nbsp;stats</li>
+        <li><b>Two lane pairs</b>, with the lineup split between&nbsp;them</li>
       </ul>
     </div>
   </section>
@@ -183,7 +180,10 @@
   <!-- Stats -->
   <section class="feature wide wrap">
     <div class="art reveal">
-      <div class="device mac"><div class="bezel"><div class="screen" data-shot="img/stats-mac.png" data-label="Mac · Stats, Team view"></div></div><div class="base"></div></div>
+      <div class="browser">
+        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>coach.framelabbowling.com</span></div>
+        <img class="screen" src="img/web-bowler.png" width="2560" height="1600" loading="lazy" alt="A bowler's season: average, strike and spare rates, a recommended drill and a chart of the last 10 games">
+      </div>
     </div>
     <div class="copy reveal d1">
       <p class="kicker">Stats</p>
@@ -195,7 +195,7 @@
   <!-- Leaves + impact -->
   <section class="feature flip wrap">
     <div class="art reveal">
-      <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/leaves-iphone.png" data-label="iPhone · Leave detail with Impact to Score"></div></div></div>
+      <div class="device phone"><div class="bezel"><div class="screen" data-shot="img/web-phone-leave.png" data-label="Phone · the 10 pin, bowler by bowler"></div></div></div>
     </div>
     <div class="copy reveal d1">
       <p class="kicker practice">Leaves &amp; impact to score</p>
@@ -219,12 +219,12 @@
   <!-- Records -->
   <section class="feature wrap">
     <div class="art reveal">
-      <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/records-iphone.png" data-label="iPhone · Program Records for a squad"></div></div></div>
+      <div class="device phone"><div class="bezel"><div class="screen" data-shot="img/web-phone-records.png" data-label="Phone · program records"></div></div></div>
     </div>
     <div class="copy reveal d1">
       <p class="kicker" style="color:var(--orange)">Program records</p>
       <h2>Chase the <em>record book.</em></h2>
-      <p>Enter your program's past records for each squad. When a bowler or team breaks one, FrameLab Coach notices, and celebrates&nbsp;it.</p>
+      <p>Enter your program's past records for each squad. When a bowler or team breaks one, FrameLab Coach marks it new this season and puts it on your recap&nbsp;card.</p>
     </div>
   </section>
 
@@ -236,9 +236,9 @@
       <p>Match recaps, Player of the Match and tournament recaps, ready for Instagram posts and stories in your school's&nbsp;colors.</p>
     </div>
     <div class="fan" id="fan" aria-hidden="true">
-      <div class="card"><div class="screen" data-shot="img/card-match.png" data-label="Match Recap card (4:5 post)"></div></div>
-      <div class="card"><div class="screen" data-shot="img/card-player.png" data-label="Player of the Match card (4:5 post)"></div></div>
-      <div class="card"><div class="screen" data-shot="img/card-tournament.png" data-label="Tournament Recap card (4:5 post)"></div></div>
+      <div class="card"><div class="screen" data-shot="img/web-card-match.png" data-label="Match Recap card (4:5 post)"></div></div>
+      <div class="card"><div class="screen" data-shot="img/web-card-player.png" data-label="Player of the Match card (4:5 post)"></div></div>
+      <div class="card"><div class="screen" data-shot="img/web-card-tournament.png" data-label="Tournament Recap card (4:5 post)"></div></div>
     </div>
     <div class="fan-labels reveal">
       <div><b>Match Recap</b>Top performers and highlights</div>
@@ -250,27 +250,30 @@
   <!-- Season PDF -->
   <section class="feature flip wrap">
     <div class="art reveal">
-      <button type="button" class="device paper zoomable" data-full="img/season-pdf.png" aria-label="Enlarge the season summary" style="max-width:360px;margin:0 auto">
-        <div class="screen" data-shot="img/season-pdf.png" data-label="Season summary PDF page (squad or bowler)"></div>
+      <button type="button" class="device paper zoomable" data-full="img/web-summary.png" aria-label="Enlarge the season summary" style="max-width:360px;margin:0 auto">
+        <div class="screen" data-shot="img/web-summary.png" data-label="Season summary PDF page (squad or bowler)"></div>
         <span class="zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg>Tap to enlarge</span>
       </button>
     </div>
     <div class="copy reveal d1">
       <p class="kicker">Season summaries</p>
       <h2>A season <em>on one page.</em></h2>
-      <p>Export a one-page PDF summary for any squad or bowler. Pick the sections and team colors in the Export Designer, add program records, and print it for the banquet or the&nbsp;scrapbook.</p>
+      <p>Make a one-page summary for any squad or bowler. Pick the sections and team colors, add a coach's note, then print it or save it as a PDF for the banquet or the&nbsp;scrapbook.</p>
     </div>
   </section>
 
   <!-- Observations -->
   <section class="feature wide wrap">
     <div class="art reveal">
-      <div class="device ipad"><div class="bezel"><div class="screen" data-shot="img/observations-ipad.png" data-label="iPad landscape · Coach Observations"></div></div></div>
+      <div class="browser">
+        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>coach.framelabbowling.com</span></div>
+        <img class="screen" src="img/web-observations.png" width="2560" height="1600" loading="lazy" alt="Coach Observations, with the bowlers each one is about">
+      </div>
     </div>
     <div class="copy reveal d1">
       <p class="kicker practice">Coach Observations</p>
       <h2>Notes that <em>stay yours.</em></h2>
-      <p>Jot what you see during any practice or game and tag the bowlers involved. Look up a bowler and every observation about them is there. Only you see&nbsp;them.</p>
+      <p>Jot what you see during any practice or game and tag the bowlers involved. Look up a bowler and every observation about them is there. Nobody else on your program can see&nbsp;them.</p>
     </div>
   </section>
 
@@ -279,7 +282,7 @@
     <div class="section-head reveal">
       <p class="kicker">Team Access</p>
       <h2>Bring your <em>whole team in.</em></h2>
-      <p>Send an invite link to assistant coaches, student scorekeepers and parents. Everyone sees the same program,&nbsp;live.</p>
+      <p>Send an invite link to assistant coaches, student scorekeepers and parents. You approve each person, and everyone sees the same program,&nbsp;live.</p>
     </div>
     <div class="roles">
       <div class="role reveal">
@@ -293,7 +296,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
         <h3>Scorekeeper</h3>
         <p class="pitch">Hand off the scoring, not the&nbsp;keys.</p>
-        <p class="detail">Can score games and finish events, but can't change the program, squads or&nbsp;bowlers.</p>
+        <p class="detail">Can score games and finish events, but can't change the program, events, squads or&nbsp;bowlers.</p>
         <span class="who">Student scorekeepers</span>
       </div>
       <div class="role reveal d2">
@@ -306,120 +309,25 @@
     </div>
   </section>
 
-  <!-- Everywhere -->
-  <section class="sync wrap">
-    <div class="section-head reveal" style="padding-top:0">
-      <p class="kicker">iCloud sync in the app</p>
-      <h2>iPhone, iPad <em>and Mac.</em></h2>
-      <p>Score on the iPad at the lanes, check stats on your iPhone on the bus, and build the season summary on your Mac. It's all the same program, synced with&nbsp;iCloud.</p>
-      <p class="note">The app and the web app don't share games, so pick one for your team to score&nbsp;on.</p>
-    </div>
-    <div class="sync-stage" aria-hidden="true">
-      <div class="device mac"><div class="bezel"><div class="screen" data-shot="img/stats-mac.png" data-label="Mac · Stats, Team view"></div></div><div class="base"></div></div>
-      <div class="device ipad"><div class="bezel"><div class="screen" data-shot="img/scoring-ipad.png" data-label="iPad · scoring"></div></div></div>
-      <div class="device iphone"><div class="bezel"><div class="screen" data-shot="img/home-iphone.png" data-label="iPhone · Home"></div></div></div>
-    </div>
-    <div class="sync-line" aria-hidden="true"></div>
-  </section>
-
-  <!-- Updates: newest first. Add a new <li> at the top for each build. -->
+  <!-- Updates: newest first. Add a new <li> at the top for each update. -->
   <section class="updates wrap" id="updates">
     <div class="section-head reveal" style="padding-top:0">
       <p class="kicker">Updates</p>
-      <h2>What's new <em>in the beta.</em></h2>
+      <h2>What's new <em>for coaches.</em></h2>
       <p>FrameLab Coach gets better every week from coaches' feedback at real&nbsp;matches.</p>
     </div>
 
     <ol class="timeline">
       <li class="latest reveal">
-        <div class="build"><h3>Web app</h3><time datetime="2026-12-29">December 29, 2026</time><span class="tag">New</span></div>
+        <div class="build"><h3>Hello, coaches</h3><time datetime="2026-12-29">December 29, 2026</time><span class="tag">New</span></div>
         <ul>
-          <li><b>FrameLab Coach on the web</b>, at coach.framelabbowling.com, for Chromebooks, PCs, Macs, tablets and phones</li>
-          <li>Squad games, Bakers, practices, stats, records, recap cards and season summaries</li>
-          <li><b>Import a backup</b> from the app to bring your program with you</li>
-        </ul>
-      </li>
-      <li class="reveal">
-        <div class="build"><h3>Build 20</h3><time datetime="2026-12-15">December 15, 2026</time></div>
-        <ul>
-          <li><b>Drag bowlers</b> into order on Start Game</li>
-          <li><b>Opponent bowler scores</b> for each game, collapsed until you need them, with a Total Only option</li>
-          <li>Notes are now <b>Coach Observations</b>, with an Observation button right on the iPad scoring screen</li>
-          <li>Match Results show the <b>pin difference</b>, and Done moved to the top</li>
-        </ul>
-      </li>
-      <li class="reveal">
-        <div class="build"><h3>Build 19</h3><time datetime="2026-12-14">December 14, 2026</time></div>
-        <ul>
-          <li><b>Program records</b> per squad: enter past records, earn new ones, and celebrate breaking them</li>
-          <li><b>Match Results peek</b> while scoring, with the opponent's score at the top</li>
-          <li>Drag to reorder lineups</li>
-          <li>Season summaries can include Program Records, with sections in two columns</li>
-        </ul>
-      </li>
-      <li class="reveal">
-        <div class="build"><h3>Build 18</h3><time datetime="2026-12-07">December 7, 2026</time></div>
-        <ul>
-          <li><b>Season summary PDFs</b> for squads and bowlers, with an Export Designer and team colors</li>
-          <li><b>Championship</b> game type for tournaments</li>
-          <li>The calendar follows your finger</li>
-          <li>Spare streaks count within one game</li>
-        </ul>
-      </li>
-      <li class="reveal">
-        <div class="build"><h3>Build 17</h3><time datetime="2026-12-07">December 7, 2026</time></div>
-        <ul>
-          <li><b>Impact to Score</b>: each missed leave shows the pins it took off the score, strike and spare bonuses included, and why</li>
-          <li>Stats in even columns with larger scores</li>
-        </ul>
-      </li>
-      <li class="reveal">
-        <div class="build"><h3>Build 16</h3><time datetime="2026-12-01">December 1, 2026</time></div>
-        <ul>
-          <li><b>Lane pairs</b>: split the lineup across two pairs with a grouped scoresheet</li>
-          <li>Recommended drills right in each practice's Drills section</li>
-        </ul>
-      </li>
-      <li class="reveal">
-        <div class="build"><h3>Build 15</h3><time datetime="2026-12-01">December 1, 2026</time></div>
-        <ul>
-          <li><b>Squad games</b> and a richer match recap card</li>
-          <li><b>Coach's notes</b> with bowler tags, and recommended practice drills from each bowler's stats</li>
-          <li>Back up a program to a file and restore it</li>
-          <li>A recommended Baker order, easier-to-read Baker tiles, and tutorials throughout</li>
+          <li><b>FrameLab Coach is online</b> at coach.framelabbowling.com, for Chromebooks, PCs, Macs, tablets and phones</li>
+          <li>Squad games, Bakers, Championship rounds and practice drills, with several people scoring at once</li>
+          <li>Stats, program records, recap cards and season summaries</li>
+          <li>Invites with <b>Full Access, Scorekeeper and View Only</b> roles</li>
         </ul>
       </li>
     </ol>
-
-    <details class="older">
-      <summary>Earlier builds</summary>
-      <ol class="timeline">
-        <li>
-          <div class="build"><h3>Build 14</h3><time datetime="2026-11-25">November 25, 2026</time></div>
-          <ul><li>Team Access lists everyone; scorekeepers can complete matches; substitutes stay in the scoresheet</li></ul>
-        </li>
-        <li>
-          <div class="build"><h3>Build 13</h3><time datetime="2026-11-21">November 21, 2026</time></div>
-          <ul><li><b>Share cards</b> for matches and tournaments in team colors; leave nicknames from FrameLab</li></ul>
-        </li>
-        <li>
-          <div class="build"><h3>Builds 10&ndash;12</h3><time datetime="2026-11-20">November 20, 2026</time></div>
-          <ul><li><b>Parent and follower access</b> that iCloud enforces; FrameLab's best stats; iPhone landscape scoring; bigger text on iPad and Mac</li></ul>
-        </li>
-        <li>
-          <div class="build"><h3>Build 9</h3><time datetime="2026-11-19">November 19, 2026</time></div>
-          <ul><li><b>Sharing roles</b>: Full Access, Scorekeeper, View Only; invite links; substitutes mid-game; pick past opponents</li></ul>
-        </li>
-        <li>
-          <div class="build"><h3>Build 3</h3><time datetime="2026-11-15">November 15, 2026</time></div>
-          <ul><li>Scorekeeper Mode that takes Face ID to leave; one roster per season; Home opens with Up Next</li></ul>
-        </li>
-        <li>
-          <div class="build"><h3>Build 2</h3><time datetime="2026-11-10">November 10, 2026</time></div>
-          <ul><li>First TestFlight build, with a setup walkthrough for new programs</li></ul>
-        </li>
-      </ol>
-    </details>
   </section>
 
   <section class="cta" id="start">
@@ -427,26 +335,23 @@
       <img class="icon" src="img/icon.png" width="96" height="96" alt="">
       <h2>Your team's season, <em>frame by frame.</em></h2>
       <div class="buttons">
-        <a class="btn primary" href="mailto:framelab.bowling@gmail.com?subject=FrameLab%20Coach%20web%20access&amp;body=School%20or%20team%3A%0AYour%20name%20and%20role%3A%0AWhat%20you%20score%20on%20%28iPad%2C%20Chromebook%2C%20PC...%29%3A%0AAlready%20using%20the%20FrameLab%20Coach%20app%3F%20%28yes%20or%20no%29%3A%0A">Request Web Access</a>
-        <a class="btn ghost" href="https://testflight.apple.com/join/vv7PHR8K">Join the TestFlight Beta</a>
+        <a class="btn primary" href="mailto:framelab.bowling@gmail.com?subject=FrameLab%20Coach%20access&amp;body=School%20or%20team%3A%0AYour%20name%20and%20role%3A%0AWhat%20you%20score%20on%20%28Chromebook%2C%20PC%2C%20tablet...%29%3A%0A">Request Access</a>
+        <a class="btn ghost" href="https://coach.framelabbowling.com/">Sign In</a>
       </div>
-      <p class="note"><b>Web:</b> any computer, tablet or phone. We'll email you a link to start your&nbsp;program.</p>
-      <p class="note"><b>App:</b> install TestFlight from the App Store, then tap the button on your iPhone, iPad or&nbsp;Mac.</p>
+      <p class="note">Tell us about your team and we'll email you a link to start your&nbsp;program.</p>
     </div>
   </section>
 </main>
 
 <footer class="foot wrap">
   <nav>
-    <a href="support/">Support</a>
-    <a href="support/#report-a-bug">Report a Bug</a>
-    <a href="privacy/">Privacy Policy</a>
-    <a href="https://coach.framelabbowling.com/">Web App Sign In</a>
+    <a href="https://coach.framelabbowling.com/">Sign In</a>
+    <a href="mailto:framelab.bowling@gmail.com?subject=FrameLab%20Coach%20help">Get Help</a>
+    <a href="https://coach.framelabbowling.com/#/privacy">Privacy Policy</a>
     <a href="../">FrameLab for bowlers</a>
-    <a href="https://testflight.apple.com/join/vv7PHR8K">TestFlight Beta</a>
     <a href="mailto:framelab.bowling@gmail.com">framelab.bowling@gmail.com</a>
   </nav>
-  <p class="fine">Made by a league bowler. iPhone, iPad, Mac and iCloud are trademarks of Apple&nbsp;Inc.</p>
+  <p class="fine">Made by a league&nbsp;bowler.</p>
 </footer>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Season summary, enlarged" hidden>
@@ -467,18 +372,9 @@
     var img = new Image();
     img.alt = "";
     img.onload = function () {
-      if (screen.closest(".mac")) {
-        // A Mac window capture sits on a desktop inside the laptop screen,
-        // clipped to the window's own rounded corners.
-        var win = document.createElement("div");
-        win.className = "win";
-        win.appendChild(img);
-        screen.prepend(win);
-      } else {
-        // Fit the frame to the screenshot's shape so nothing gets cropped.
-        screen.style.aspectRatio = img.naturalWidth + " / " + img.naturalHeight;
-        screen.prepend(img);
-      }
+      // Fit the frame to the screenshot's shape so nothing gets cropped.
+      screen.style.aspectRatio = img.naturalWidth + " / " + img.naturalHeight;
+      screen.prepend(img);
       screen.classList.add("has-shot");
     };
     img.src = screen.dataset.shot;
